@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1220"><title>MACHINING CARE</title>
+<style>
+:root{--bg:#0b1220;--p:#142239;--line:#2a3d57;--t:#e8eef7;--m:#93a4bb;--b:#4da3ff;--c:#54d6d0;--a:#f4bd62}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#183451 0,transparent 35%),var(--bg);color:var(--t);font:15px Arial,"Noto Sans KR",sans-serif;line-height:1.55}.wrap{max-width:1100px;margin:auto;padding:22px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0 18px}.brand{display:flex;gap:12px;align-items:center}.logo{background:linear-gradient(145deg,#2379c9,#173d67);padding:10px 12px;border-radius:12px;font-weight:bold}.brand h1{font-size:19px;letter-spacing:1px;margin:0}.brand small,.muted{color:var(--m)}.brand small{font-size:11px}.status{color:#6bd6a4;border:1px solid #2d765c;border-radius:30px;padding:5px 10px;font-size:11px}.hero{padding:30px 0 15px}.eyebrow{color:var(--c);letter-spacing:2px;font-size:11px;font-weight:bold}.hero h2{font-size:clamp(28px,5vw,42px);line-height:1.2;margin:10px 0}.hero h2 span{color:var(--b)}.hero p{color:var(--m);max-width:680px}.stats,.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.stat,.card,.term{background:linear-gradient(145deg,#142239,#101a2b);border:1px solid var(--line);border-radius:14px;padding:16px}.stat small{display:block;color:var(--m);font-size:11px}.stat strong{font-size:20px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.tab,button{cursor:pointer;border-radius:9px;padding:10px 14px}.tab{background:#101b2c;border:1px solid var(--line);color:var(--m)}.tab.active{background:#173c62;border-color:#397db7;color:white}.section{display:none}.section.active{display:block}.head{margin:20px 0 14px}.head h3{margin:0;font-size:21px}.head p,.card p{color:var(--m);font-size:13px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));margin:0}.card h4{margin:0 0 5px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:12px;color:#b9c8db}select,input.search{width:100%;padding:11px;background:#0b1524;border:1px solid #344a66;border-radius:9px;color:var(--t)}.primary{background:linear-gradient(90deg,#247cc8,#2862a0);border:0;color:white;font-weight:bold}.secondary{background:#17263b;border:1px solid #3a526f;color:#dbe8f7}.result{display:none;margin-top:14px;padding:14px;background:#0b1727;border:1px solid #31506e;border-radius:10px}.result.show{display:block}.result h5{margin:0 0 8px;color:var(--c)}.result ul{padding-left:20px;color:#c5d2e2;font-size:13px}.risk{display:inline-block;padding:5px 10px;border-radius:7px;font-size:12px;font-weight:700;margin:8px 0}.risk.low{background:#173a32;color:#79e0b2;border:1px solid #286b56}.risk.mid{background:#3a301b;color:#ffd17c;border:1px solid #82652d}.risk.high{background:#401f27;color:#ff9b9b;border:1px solid #87404b}.machine-note{background:#142b40;border-left:3px solid #4da3ff;padding:10px 12px;border-radius:6px;color:#c9dff5;font-size:12px;margin:10px 0}.notice{font-size:11px;color:var(--a);border-left:3px solid var(--a);padding:9px 12px;background:#332a1a55;margin-top:14px}.term-list{display:grid;gap:9px;margin-top:12px}.term{padding:12px 15px}.term p{margin:4px 0 0;color:var(--m);font-size:13px}.check-group{margin:14px 0}.check-group h4{color:var(--c);font-size:14px}.check{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #23344a;font-size:13px}.check input{accent-color:var(--b);margin-top:4px}.progress{height:8px;background:#25364b;border-radius:20px;overflow:hidden;margin:10px 0}.progress div{height:100%;width:0;background:linear-gradient(90deg,#3c9bea,#58d7c8)}footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 0;color:#788ba5;font-size:11px}@media(max-width:680px){.wrap{padding:15px}.grid{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:10px}.stat strong{font-size:16px}.status{display:none}}
+</style></head><body><main class="wrap">
+<header><div class="brand"><div class="logo">MC</div><div><h1>MACHINING CARE</h1><small>SMART WORKSHOP ASSISTANT · 기계 가공 현장 도우미</small></div></div><div class="status">● VERSION 2.2 · TAB NAVIGATION FIX</div></header>
+<section class="hero"><div class="eyebrow">MACHINING · INSPECTION · KNOWLEDGE</div><h2>가공 현장의 문제를<br><span>더 빠르고 정확하게.</span></h2><p>초보 작업자를 위한 가공 불량 참고 진단, 기계 용어 검색, 작업 전후 점검 도구를 한곳에 모았습니다.</p></section>
+<div class="stats"><div class="stat"><small>대표 증상 진단</small><strong>6 <small>가지</small></strong></div><div class="stat"><small>현장 용어 데이터</small><strong>24 <small>개</small></strong></div><div class="stat"><small>작업 점검 항목</small><strong>10 <small>개</small></strong></div></div>
+<nav class="tabs"><button class="tab active" data-tab="diagnosis">01 불량 진단</button><button class="tab" data-tab="glossary">02 현장 용어 (24)</button><button class="tab" data-tab="checklist">03 작업 점검표</button></nav>
+<section class="section active" id="diagnosis"><div class="head"><h3>가공 불량 참고 진단</h3><p>장비와 증상을 선택하면 위험도, 가능한 원인, 장비별 확인 포인트와 점검 방향을 확인합니다.</p></div><div class="grid"><div class="card"><h4>증상 선택</h4><p>현재 작업물에서 가장 가까운 증상을 선택하세요.</p><div class="field"><label>가공 장비</label><select id="machine"><option>밀링</option><option>선반</option><option>CNC</option><option>기타</option></select></div><div class="field"><label>관찰된 증상</label><select id="symptom"><option value="dimension">치수 오차</option><option value="rough">표면 거칠기 / 줄무늬</option><option value="vibration">가공 중 진동 / 떨림</option><option value="burr">버(Burr) 발생</option><option value="tool">공구 마모 / 파손</option><option value="chatter">이상 소음</option></select></div><button class="primary" id="diagnose">진단 결과 확인</button><div class="notice">교육용 참고 정보입니다. 실제 원인은 장비 상태, 소재, 공구, 작업 조건을 함께 확인해야 합니다.</div></div><div class="card"><h4>진단 결과</h4><p>선택한 증상의 가능한 원인과 점검 순서가 표시됩니다.</p><div class="result show" id="diagnosisResult"><h5>진단 대기 중</h5><p class="muted">왼쪽에서 증상을 선택하고 버튼을 눌러주세요.</p></div></div></div></section>
+<section class="section" id="glossary"><div class="head"><h3>기계 현장 용어 사전</h3><p>용어 또는 설명의 일부를 입력해 검색할 수 있습니다.</p></div><input class="search" id="termSearch" placeholder="예: 백래시, 절삭속도, 이송속도"><div class="term-list" id="termList"></div></section>
+<section class="section" id="checklist"><div class="head"><h3>작업 전후 안전 점검표</h3><p>해당 항목을 확인한 뒤 체크하세요. 진행률은 자동 계산됩니다.</p></div><div class="card"><div style="display:flex;justify-content:space-between"><b>점검 진행률</b><b id="progressText">0 / 10</b></div><div class="progress"><div id="progressBar"></div></div><div id="checkItems"></div><button class="secondary" id="resetChecks">점검표 초기화</button><p class="muted">실제 작업에서는 학교·사업장의 공식 안전수칙과 담당자 지시를 우선하세요.</p></div></section>
+<footer><b>MACHINING CARE</b> · 교육용 웹앱 시제품<br>본 도구는 학습 및 점검 보조용이며 장비 제조사 매뉴얼과 현장 안전 절차를 대체하지 않습니다.</footer></main>
+
+<script>
+/* 탭 전환: 모바일에서도 각 메뉴가 정상적으로 열리도록 연결 */
+document.querySelectorAll(".tab").forEach(button => {
+  button.addEventListener("click", () => {
+    const targetId = button.dataset.tab;
+    document.querySelectorAll(".tab").forEach(tab => {
+      tab.classList.toggle("active", tab === button);
+    });
+    document.querySelectorAll(".section").forEach(section => {
+      section.classList.toggle("active", section.id === targetId);
+    });
+  });
+});
+
+const data={
+dimension:{title:"치수 오차",risk:"mid",riskText:"주의 · 측정과 설정값 재확인",causes:["공구 길이·반경 보정값 또는 좌표 설정 오류","공작물 고정 상태나 기준면 설정 오류","공구 마모, 열변형 또는 측정 방법 차이"],actions:["도면의 기준면과 측정 위치를 다시 확인합니다.","장비가 정지된 상태에서 공작물과 공구의 고정 상태를 확인합니다.","측정기를 영점 조정하고 여러 지점의 치수를 비교합니다.","CNC라면 프로그램 좌표와 공구 보정값을 담당자와 함께 확인합니다."]},
+rough:{title:"표면 거칠기 / 줄무늬",risk:"mid",riskText:"주의 · 공구와 작업 조건 확인",causes:["공구 날끝 마모 또는 절삭날 손상","이송·절삭 조건이 소재와 공구 조합에 적합하지 않음","공작물 또는 공구 고정 강성 부족"],actions:["가공면의 줄무늬 방향과 간격을 관찰하고 기록합니다.","장비 정지 후 공구 날끝의 마모나 손상 여부를 확인합니다.","공작물과 공구의 체결 상태를 확인합니다.","절삭 조건 변경은 공구·장비 제조사 권장 범위와 지도자의 지시에 따릅니다."]},
+vibration:{title:"가공 중 진동 / 떨림",risk:"high",riskText:"높음 · 작업을 안전하게 정지하고 보고",causes:["공작물 또는 공구 고정 불량","공구 돌출 길이가 길거나 장비 강성이 부족함","회전·이송 조건과 공구·소재 조합이 맞지 않음"],actions:["진동이 심하거나 갑자기 발생하면 안전 절차에 따라 장비를 정지합니다.","장비가 완전히 정지한 뒤 공작물, 바이스, 공구 홀더의 체결 상태를 확인합니다.","공구 돌출 길이와 장비 상태를 담당자와 확인합니다.","원인을 확인하기 전 임의로 재가동하지 않습니다."]},
+burr:{title:"버(Burr) 발생",risk:"mid",riskText:"주의 · 날카로운 모서리 취급 주의",causes:["공구 날끝 마모 또는 절삭날 형상 문제","소재 특성과 절삭 조건의 영향","가공 방향이나 공정 순서의 영향"],actions:["버가 발생한 위치와 방향을 기록합니다.","장비 정지 후 공구 날끝과 소재 상태를 확인합니다.","버 제거는 장비 정지 상태에서 적절한 도구와 보호구를 사용해 지도하에 진행합니다.","도면의 모서리 처리 기준이 있는지 확인합니다."]},
+tool:{title:"공구 마모 / 파손",risk:"high",riskText:"높음 · 작업 정지 및 담당자 확인",causes:["공구 수명 초과 또는 날끝 손상","공구·소재 조합에 적합하지 않은 절삭 조건","칩 배출 또는 냉각·윤활 상태 문제"],actions:["공구 파손이나 비정상적인 마모가 보이면 안전 절차에 따라 장비를 정지합니다.","장비가 완전히 정지한 뒤 공구의 마모 형태와 파손 위치를 확인합니다.","소재, 공구 종류, 작업 조건 및 사용 시간을 기록합니다.","공구 교체와 재가동 여부는 담당자 확인 후 결정합니다."]},
+chatter:{title:"이상 소음",risk:"high",riskText:"높음 · 작업 정지 및 장비 상태 확인",causes:["공구 또는 공작물 체결 불량","베어링·구동부 등 장비 상태 이상 가능성","가공 중 진동 또는 공구 손상"],actions:["평소와 다른 소음이 발생하면 안전 절차에 따라 작업을 정지합니다.","장비가 완전히 정지한 뒤 외관과 체결 상태를 확인합니다.","소음 발생 시점, 위치, 작업 조건을 기록합니다.","내부 구동부는 임의 분해하지 말고 담당자나 정비 담당자에게 점검을 요청합니다."]}
+};
+const machineNotes={
+"밀링":"밀링은 바이스·클램프의 공작물 고정, 공구 홀더 체결, 공구 돌출 길이와 테이블 주변 상태를 우선 확인합니다.",
+"선반":"선반은 척의 공작물 파지 상태, 공작물 돌출 길이, 공구대 체결과 회전부 주변 안전 상태를 담당자와 확인합니다.",
+"CNC":"CNC는 프로그램 좌표계, 공구 보정값, 공구 수명·알람 이력과 작업 지시서의 조건이 일치하는지 확인합니다.",
+"기타":"장비별 제조사 매뉴얼과 해당 실습장의 안전 절차를 우선 확인합니다."
+};
+document.getElementById("diagnose").onclick=()=>{
+ const d=data[document.getElementById("symptom").value];
+ const m=document.getElementById("machine").value;
+ const el=document.getElementById("diagnosisResult");
+ el.classList.add("show");
+ el.innerHTML=`<span class="muted">${m} · 교육용 참고 진단</span><br><span class="risk ${d.risk}">${d.riskText}</span><h5>${d.title}</h5><b>가능한 원인</b><ul>${d.causes.map(x=>`<li>${x}</li>`).join("")}</ul><b>장비별 확인 포인트</b><div class="machine-note">${machineNotes[m]}</div><b>기본 점검 순서</b><ul>${d.actions.map(x=>`<li>${x}</li>`).join("")}</ul><p class="muted">※ 증상만으로 원인을 확정할 수 없습니다. 이상 진동·소음·공구 파손 등 위험 징후가 있으면 재가동하지 말고 담당자에게 보고하세요.</p>`;
+};
+const terms=[
+["백래시(Backlash)","기어 또는 나사 구동부에서 운동 방향을 바꿀 때 맞물림 틈새 때문에 생기는 유격입니다."],
+["절삭속도(Cutting Speed)","공구와 공작물 접촉 부위의 상대적인 절삭 이동 속도입니다. 보통 m/min으로 표시합니다."],
+["이송속도(Feed Rate)","공구가 공작물에 대해 이동하는 속도입니다. 방식에 따라 mm/min 또는 mm/rev 등을 사용합니다."],
+["스핀들(Spindle)","공구 또는 공작물을 회전시키는 장비의 주축입니다."],
+["RPM","1분 동안 회전하는 횟수인 분당 회전수입니다."],
+["공구 오프셋(Offset)","공구 길이·반경 차이를 보정하기 위해 CNC 등에 입력하는 값입니다."],
+["기준면(Datum)","치수 측정이나 가공 위치를 정할 때 기준으로 삼는 면 또는 점입니다."],
+["버(Burr)","가공 후 모서리 등에 남는 얇고 날카로운 돌출 부분입니다."],
+["공차(Tolerance)","도면에서 허용하는 치수의 최대·최소 편차 범위입니다."],
+["척(Chuck)","선반 등에서 공작물을 잡아 고정하는 장치입니다."],
+["바이스(Vise)","밀링 작업 등에서 공작물을 물려 고정하는 장치입니다."],
+["절삭유(Cutting Fluid)","가공 중 냉각, 윤활 및 칩 배출 보조 등을 위해 사용하는 유체입니다."],
+["공구 돌출량(Stick-out)","공구 홀더의 끝에서 공구 끝단까지 밖으로 나온 길이입니다. 지나치게 길면 강성이 낮아져 진동이 커질 수 있습니다."],
+["런아웃(Runout)","회전하는 공구나 공작물이 기준 회전축에서 벗어나 흔들리는 정도입니다."],
+["클램핑(Clamping)","공작물이나 공구를 움직이지 않도록 고정하는 작업 또는 상태입니다."],
+["엔드밀(End Mill)","주로 밀링 가공에서 측면과 끝면의 절삭에 사용하는 회전 절삭 공구입니다."],
+["페이스밀(Face Mill)","주로 공작물의 넓은 평면을 가공하는 데 사용하는 밀링 커터입니다."],
+["드릴링(Drilling)","드릴을 사용해 소재에 원형 구멍을 만드는 가공입니다."],
+["리밍(Reaming)","미리 뚫은 구멍의 치수 정밀도와 표면 상태를 개선하는 마무리 가공입니다."],
+["탭핑(Tapping)","탭 공구를 사용해 구멍 안쪽에 암나사를 가공하는 작업입니다."],
+["카운터싱크(Countersink)","구멍 입구를 원뿔 형태로 넓혀 접시머리 나사 등이 들어가도록 가공하는 작업 또는 공구입니다."],
+["표면거칠기(Surface Roughness)","가공된 표면의 미세한 요철 상태를 나타내는 특성입니다."],
+["공구수명(Tool Life)","공구가 요구되는 가공 품질을 유지하며 사용할 수 있는 시간 또는 가공량입니다."],
+["칩 브레이커(Chip Breaker)","절삭 중 발생하는 칩이 길게 이어지지 않도록 칩의 형태와 흐름을 제어하는 구조입니다."]
+];
+function renderTerms(q=""){let found=terms.filter(t=>(t[0]+t[1]).toLowerCase().includes(q.toLowerCase()));document.getElementById("termList").innerHTML=found.length?found.map(t=>`<article class="term"><b>${t[0]}</b><p>${t[1]}</p></article>`).join(""):"<p class='muted'>검색 결과가 없습니다.</p>"}document.getElementById("termSearch").oninput=e=>renderTerms(e.target.value);renderTerms();
+const groups={"작업 전 확인":["작업 지시서와 도면의 최신 버전을 확인했다.","보호안경 등 작업에 필요한 보호구를 착용했다.","공작물과 공구가 올바르게 고정되어 있는지 확인했다.","방호장치와 비상정지 장치의 상태를 확인했다.","작업 구역에 불필요한 물건이 없는지 확인했다."],"작업 후 확인":["장비를 정해진 절차에 따라 정지했다.","공작물과 공구를 안전하게 분리·정리했다.","칩과 절삭유를 안전한 방법으로 정리했다.","장비 주변과 작업대를 정리했다.","이상 발생 여부와 작업 결과를 기록했다."]};let host=document.getElementById("checkItems");host.innerHTML=Object.entries(groups).map(([g,items])=>`<div class="check-group"><h4>${g}</h4>${items.map(x=>`<label class="check"><input type="checkbox"><span>${x}</span></label>`).join("")}</div>`).join("");function progress(){let n=host.querySelectorAll("input:checked").length;document.getElementById("progressText").textContent=`${n} / 10`;document.getElementById("progressBar").style.width=(n*10)+"%"}host.onchange=progress;document.getElementById("resetChecks").onclick=()=>{host.querySelectorAll("input").forEach(x=>x.checked=false);progress()};
+</script></body></html>
